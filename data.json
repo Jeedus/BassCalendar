@@ -1,7 +1,7 @@
 {
   "_rules": "Never change or reuse an existing show id or festival id. Crew RSVPs are saved against these ids, so renaming one erases everyone's plans for it. New shows get new ids; fix typos in title/venue/etc but keep the id. GENRE GATE (non-bass acts have slipped in three times: hard techno, dance pop, breakcore), check every new show before adding it: 1) Never add a show headlined by anyone in skip or marked not_bass in artists.json. 2) If the headliner isn't in artists.json, research what they are known for (bio, Beatport genre, label, festival pages; not the venue's or ticket site's 'electronic' category) and add them with genre, style and source; if they aren't bass music add them with not_bass: true and put them in skip. 3) Bass music here is dubstep, riddim, melodic bass/future bass, drum & bass, UK/deep dubstep, wonky/experimental bass, bass house, and bass-adjacent festival trap, livetronica, midtempo and orchestral bass. Breakcore, drill 'n' bass, IDM, cybergrind, digital hardcore, hardcore, techno, trance, regular house, hyperpop, synth-pop, dance pop and pop EDM are not bass music, even when a listing calls them electronic. 4) If you can't confirm from a source that the headliner plays bass music, leave the show out and mention it in the update message. 5) A show's genre is always its headliner's genre in artists.json, never the venue's or event's category. Every show has a support list: [] when no support acts are announced.",
-  "updated": "2026-11-07",
-  "checked": "2026-11-07",
+  "updated": "2026-11-13",
+  "checked": "2026-11-13",
   "links": {},
   "locals": [],
   "skip": [
@@ -316,13 +316,16 @@
       "date": "2026-12-04",
       "doors": "22:00",
       "title": "Sullivan King",
-      "support": [],
+      "support": [
+        "Avello",
+        "CHYL"
+      ],
       "venue": "Radius",
       "addr": "640 W Cermak Rd",
       "city": "Chicago",
       "genre": "riddim",
-      "flag": "Only one ticket site lists this so far. Confirm with Radius before buying.",
-      "url": "https://concerts50.com/show/sullivan-king-in-chicago-tickets-dec-04-2026"
+      "url": "https://www.radius-chicago.com/events/detail/1611525",
+      "age": "18+"
     },
     {
       "id": "gorillat",
@@ -353,6 +356,21 @@
       "city": "Chicago",
       "genre": "dubstep",
       "url": "https://thedailyfrequency.com/2026/10/06/zeds-dead-chicago-2026/"
+    },
+    {
+      "id": "hex-cougar-acyan",
+      "date": "2026-12-11",
+      "doors": null,
+      "title": "Hex Cougar x Acyan",
+      "tag": "Live, Laugh, Trap Tour",
+      "support": [],
+      "venue": "Sound-Bar",
+      "addr": "226 W Ontario St",
+      "city": "Chicago",
+      "genre": "melodic",
+      "age": "21+",
+      "added": "2026-11-13",
+      "url": "https://sound-bar.com/events/hex-cougar-x-acyan-live-laugh-trap-tour/"
     },
     {
       "id": "jason-leech",
@@ -543,6 +561,21 @@
       "url": "https://ramovachicago.com/calendar"
     },
     {
+      "id": "boogie-t",
+      "date": "2027-02-12",
+      "doors": "22:00",
+      "title": "Boogie T",
+      "tag": "360 Set",
+      "support": [],
+      "venue": "Cermak Hall at Radius",
+      "addr": "640 W Cermak Rd",
+      "city": "Chicago",
+      "genre": "dubstep",
+      "flag": "Only one ticket site lists this so far. Confirm with the venue before buying.",
+      "added": "2026-11-13",
+      "url": "https://concerts50.com/show/boogie-t-in-chicago-tickets-feb-12-2027"
+    },
+    {
       "id": "cyclops",
       "date": "2027-02-19",
       "doors": "20:00",
@@ -644,6 +677,40 @@
       "flag": "Only one ticket site lists this so far. Confirm with the venue before buying.",
       "added": "2026-10-31",
       "url": "https://concerts50.com/show/kayzo-in-chicago-tickets-mar-06-2027"
+    },
+    {
+      "id": "taiki-nulight",
+      "date": "2027-03-13",
+      "doors": "22:00",
+      "title": "Taiki Nulight",
+      "tag": "Full Circle Tour",
+      "support": [
+        "Joker"
+      ],
+      "venue": "Concord Music Hall",
+      "addr": "2047 N Milwaukee Ave",
+      "city": "Chicago",
+      "genre": "house",
+      "price": "$19.50",
+      "age": "18+",
+      "added": "2026-11-13",
+      "url": "https://concordmusichall.com/calendar/taiki-nulight-2/"
+    },
+    {
+      "id": "lsdream",
+      "date": "2027-03-27",
+      "doors": "22:00",
+      "title": "LSDREAM",
+      "tag": "Bee Here Now Tour",
+      "support": [
+        "Seth David"
+      ],
+      "venue": "Radius",
+      "addr": "640 W Cermak Rd",
+      "city": "Chicago",
+      "genre": "wonky",
+      "added": "2026-11-13",
+      "url": "https://concerts50.com/show/lsdream-in-chicago-tickets-mar-27-2027"
     }
   ],
   "festivals": [

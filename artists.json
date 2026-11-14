@@ -1090,6 +1090,21 @@
    "genre": "dubstep",
    "style": "hardstyle/dubstep/trap bass, rocktronic",
    "source": "https://en.wikipedia.org/wiki/Kayzo"
+  },
+  "LSDREAM": {
+   "genre": "wonky",
+   "style": "psychedelic bass (WAKAAN)",
+   "source": "https://edm.com/music-releases/lsdream-renegades-light-wakaan"
+  },
+  "Boogie T": {
+   "genre": "dubstep",
+   "style": "wobbly dubstep / riddim (Drama Club)",
+   "source": "https://redlightmanagement.com/artists/boogie-t/"
+  },
+  "Hex Cougar": {
+   "genre": "melodic",
+   "style": "future bass / melodic trap / hardwave",
+   "source": "https://edmidentity.com/tag/hex-cougar"
   }
  }
 }
