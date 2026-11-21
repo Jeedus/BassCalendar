@@ -1105,6 +1105,17 @@
    "genre": "melodic",
    "style": "future bass / melodic trap / hardwave",
    "source": "https://edmidentity.com/tag/hex-cougar"
+  },
+  "OMNOM": {
+   "genre": "house",
+   "style": "bass house / left-of-center bass-fueled house (Dirtybird, Insomniac)",
+   "source": "https://dirtybirdrecords.com/pages/fo-free"
+  },
+  "Temper City": {
+   "genre": "adj",
+   "style": "indie rock/pop trio with electronic touches",
+   "not_bass": true,
+   "source": "https://themusic.com.au/news/honestly-surreal-temper-city-are-self-aware-when-it-comes-to-their-viral-rise/UtboREdGSUg/28-08-26"
   }
  }
 }
