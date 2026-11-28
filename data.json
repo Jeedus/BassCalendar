@@ -1,7 +1,7 @@
 {
   "_rules": "Never change or reuse an existing show id or festival id. Crew RSVPs are saved against these ids, so renaming one erases everyone's plans for it. New shows get new ids; fix typos in title/venue/etc but keep the id. GENRE GATE (non-bass acts have slipped in three times: hard techno, dance pop, breakcore), check every new show before adding it: 1) Never add a show headlined by anyone in skip or marked not_bass in artists.json. 2) If the headliner isn't in artists.json, research what they are known for (bio, Beatport genre, label, festival pages; not the venue's or ticket site's 'electronic' category) and add them with genre, style and source; if they aren't bass music add them with not_bass: true and put them in skip. 3) Bass music here is dubstep, riddim, melodic bass/future bass, drum & bass, UK/deep dubstep, wonky/experimental bass, bass house, and bass-adjacent festival trap, livetronica, midtempo and orchestral bass. Breakcore, drill 'n' bass, IDM, cybergrind, digital hardcore, hardcore, techno, trance, regular house, hyperpop, synth-pop, dance pop and pop EDM are not bass music, even when a listing calls them electronic. 4) If you can't confirm from a source that the headliner plays bass music, leave the show out and mention it in the update message. 5) A show's genre is always its headliner's genre in artists.json, never the venue's or event's category. Every show has a support list: [] when no support acts are announced.",
-  "updated": "2026-11-20",
-  "checked": "2026-11-20",
+  "updated": "2026-11-27",
+  "checked": "2026-11-27",
   "links": {
     "Whales": {
       "sc": "https://soundcloud.com/whalesfm",
@@ -37,9 +37,23 @@
     },
     "JKYL & HYDE": {
       "sc": "https://soundcloud.com/jkylxhyde"
+    },
+    "Whethan": {
+      "sc": "https://soundcloud.com/whethan"
+    },
+    "Kai Wachi": {
+      "sc": "https://soundcloud.com/kaiwachi"
+    },
+    "Flosstradamus": {
+      "sc": "https://soundcloud.com/flosstradamus"
+    },
+    "Modestep": {
+      "sc": "https://soundcloud.com/modestep"
     }
   },
-  "locals": [],
+  "locals": [
+    "Flosstradamus"
+  ],
   "skip": [
     "Bassvictim",
     "HHUNTER",
@@ -491,6 +505,21 @@
       "url": "https://app.discotech.me/events/38253282-svdden-death-at-the-salt-shed"
     },
     {
+      "id": "modestep-2026-12-18",
+      "date": "2026-12-18",
+      "doors": "22:00",
+      "title": "Modestep",
+      "support": [],
+      "venue": "Sound-Bar",
+      "addr": "226 W Ontario St",
+      "city": "Chicago",
+      "genre": "dubstep",
+      "price": "$10 to $20",
+      "flag": "Listed on Songkick and JamBase. Sound-Bar's own page bills Babsy that night and doesn't name Modestep yet",
+      "added": "2026-11-27",
+      "url": "https://www.jambase.com/show/modestep-sound-bar-20261218"
+    },
+    {
       "id": "paper-skies",
       "date": "2026-12-19",
       "doors": "22:00",
@@ -502,6 +531,21 @@
       "city": "Chicago",
       "genre": "melodic",
       "url": "https://posh.vip/e/paper-skies-greyscale-tour"
+    },
+    {
+      "id": "flosstradamus-2026-12-26",
+      "date": "2026-12-26",
+      "doors": "22:00",
+      "title": "Flosstradamus",
+      "tag": "Xmas Weekend",
+      "support": [],
+      "venue": "Sound-Bar",
+      "addr": "226 W Ontario St",
+      "city": "Chicago",
+      "genre": "adj",
+      "age": "21+",
+      "added": "2026-11-27",
+      "url": "https://sound-bar.com/events/flosstradamus-xmas-weekend-at-sound-bar/"
     },
     {
       "id": "whethan-nye",
@@ -590,6 +634,20 @@
       "city": "Chicago",
       "genre": "dubstep",
       "url": "https://edm.com/events/levity-vow-break-north-american-laser-record-octobot-production/"
+    },
+    {
+      "id": "flux-pavilion-2027-02-05",
+      "date": "2027-02-05",
+      "doors": null,
+      "title": "Flux Pavilion",
+      "support": [],
+      "venue": "Sound-Bar",
+      "addr": "226 W Ontario St",
+      "city": "Chicago",
+      "genre": "dubstep",
+      "age": "21+",
+      "added": "2026-11-27",
+      "url": "https://sound-bar.com/events/flux-pavilion-at-sound-bar-2/"
     },
     {
       "id": "effin",
@@ -986,8 +1044,9 @@
       "city": "Chillicothe",
       "st": "IL",
       "lineup": "tba",
-      "last": "May 21–24, 2026 (Memorial Day weekend)",
-      "url": "https://summercampfestival.com/"
+      "last": "May 21–24, 2026 (canceled less than two weeks out)",
+      "url": "https://summercampfestival.com/",
+      "note": "The 2026 25th anniversary edition was canceled. No 2027 dates announced yet."
     },
     {
       "id": "bwm-2027",
@@ -1007,15 +1066,16 @@
       "id": "electric-forest-2027",
       "name": "Electric Forest",
       "edition": "2027",
-      "start": null,
-      "end": null,
+      "start": "2027-06-24",
+      "end": "2027-06-27",
       "sortKey": "2027-06-24",
       "place": "Double JJ Resort",
       "city": "Rothbury",
       "st": "MI",
       "lineup": "tba",
       "last": "June 25–28, 2026",
-      "url": "https://electricforestfestival.com/"
+      "url": "https://electricforestfestival.com/",
+      "note": "Dates are confirmed on the festival site. No lineup yet."
     },
     {
       "id": "north-coast-2027",
