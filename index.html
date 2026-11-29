@@ -945,6 +945,27 @@ button.pchip{cursor:pointer}
 .mhead{align-items:flex-end}
 .racts,.hero .acts{max-width:420px}
 @media (max-width:640px){.racts,.hero .acts{max-width:none}.bar #countLine{display:none}}
+/* duo layout: on wide screens the month grid and the day panel sit side by side.
+   The panel is as tall as the grid (or the window, if that is shorter) and scrolls on its own.
+   With the filter rail open the content column is narrower, so it needs a wider window. */
+@media (min-width:1280px){
+.main.collapsed #monthView{display:grid;grid-template-columns:minmax(0,17fr) minmax(380px,10fr);column-gap:28px}
+.main.collapsed #monthView>.mhead{grid-column:1/-1;margin-bottom:16px}
+.main.collapsed #monthView>.grid{grid-column:1;grid-row:2;align-self:start}
+.main.collapsed #monthView>.daypanel{grid-column:2;grid-row:2;align-self:start;position:sticky;top:calc(56px + 16px + env(safe-area-inset-top,0px));height:0;min-height:min(100%,calc(100dvh - 88px - env(safe-area-inset-top,0px)));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.main.collapsed #monthView>.daypanel>div:first-child{display:none}
+.main.collapsed #monthView>.daypanel .dayhead{position:sticky;top:0;z-index:1;background:var(--paper);padding-bottom:10px;border-top-width:2px}
+.main.collapsed #monthView .ev>span:nth-child(2){overflow-wrap:break-word;hyphens:auto}
+}
+@media (min-width:1700px){
+.main:not(.collapsed) #monthView{display:grid;grid-template-columns:minmax(0,17fr) minmax(380px,10fr);column-gap:28px}
+.main:not(.collapsed) #monthView>.mhead{grid-column:1/-1;margin-bottom:16px}
+.main:not(.collapsed) #monthView>.grid{grid-column:1;grid-row:2;align-self:start}
+.main:not(.collapsed) #monthView>.daypanel{grid-column:2;grid-row:2;align-self:start;position:sticky;top:calc(56px + 16px + env(safe-area-inset-top,0px));height:0;min-height:min(100%,calc(100dvh - 88px - env(safe-area-inset-top,0px)));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.main:not(.collapsed) #monthView>.daypanel>div:first-child{display:none}
+.main:not(.collapsed) #monthView>.daypanel .dayhead{position:sticky;top:0;z-index:1;background:var(--paper);padding-bottom:10px;border-top-width:2px}
+.main:not(.collapsed) #monthView .ev>span:nth-child(2){overflow-wrap:break-word;hyphens:auto}
+}
 </style>
 </head>
 <body>
@@ -2107,6 +2128,8 @@ function renderMonth(){
   const list=inMonth?(vmap[sel]||[]):vis.filter(s=>{const p=parts(s.date);return p.y===y&&p.m===m;});
   const mStart=iso(y,m,1),mEnd=iso(y,m,days);
   const flist=inMonth?festsOn(sel):FESTS.filter(f=>f.start&&f.start<=mEnd&&f.end>=mStart&&fvis(f));
+  /* in the duo layout the day panel scrolls on its own, so a new day starts at its top */
+  const dkey=inMonth?sel:"m"+y+"-"+m;const dp=document.querySelector("#monthView>.daypanel");if(dp&&dp.dataset.k!==dkey){dp.dataset.k=dkey;dp.scrollTop=0;}
   $("dayTitle").textContent=inMonth?(sel===TODAY?"Tonight, "+MON[parts(sel).m]+" "+parts(sel).d:longDate(sel)):"All of "+MONTHS[m];
   const tot=list.length+flist.length;
   $("dayMeta").textContent=list.length+(list.length===1?" show":" shows")+(flist.length?" + "+flist.length+(flist.length===1?" festival":" festivals"):"");
