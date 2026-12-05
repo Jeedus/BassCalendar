@@ -1126,6 +1126,45 @@
    "genre": "adj",
    "style": "festival trap",
    "source": "https://en.wikipedia.org/wiki/Flosstradamus"
+  },
+  "Hydraulix": {
+   "genre": "dubstep",
+   "style": "dubstep with deep/UK and trap leanings (Sydney; Bassrush)",
+   "confidence": "medium",
+   "source": "https://ukf.com/read/the-rise-of-hydraulix"
+  },
+  "Sanzu": {
+   "genre": "riddim",
+   "style": "dubstep / deathstep / riddim",
+   "source": "https://concerts50.com/artists/sanzu-tour-dates"
+  },
+  "MYTHM": {
+   "genre": "riddim",
+   "style": "bass producer (Vancouver); co-headlines riddim shows with Sanzu",
+   "confidence": "low",
+   "source": "https://mythm.bandcamp.com/track/damage"
+  },
+  "RZRKT": {
+   "genre": "dubstep",
+   "style": "dark, technical dubstep (Laredo TX; Bassrush, Subsidia)",
+   "source": "https://monstercat.com/artist/rzrkt"
+  },
+  "Viperactive": {
+   "genre": "dubstep",
+   "style": "dubstep / trap bass (Monstercat, Joytime Collective)",
+   "confidence": "medium",
+   "source": "https://monstercat.com/artist/viperactive"
+  },
+  "SPAG": {
+   "genre": "dubstep",
+   "style": "dubstep (formerly Spag Heddy; Kannibalen)",
+   "confidence": "medium",
+   "source": "https://www.edmtunes.com/2026/05/spag-this-is-spag-ep/"
+  },
+  "Hi I'm Ghost": {
+   "genre": "riddim",
+   "style": "riddim / heavy dubstep duo (Bassrush)",
+   "source": "https://relentlessbeats.com/2020/02/mt-eden-hi-im-ghost-deliver-next-gen-riddim"
   }
  }
 }

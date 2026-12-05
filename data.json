@@ -1,7 +1,7 @@
 {
   "_rules": "Never change or reuse an existing show id or festival id. Crew RSVPs are saved against these ids, so renaming one erases everyone's plans for it. New shows get new ids; fix typos in title/venue/etc but keep the id. GENRE GATE (non-bass acts have slipped in three times: hard techno, dance pop, breakcore), check every new show before adding it: 1) Never add a show headlined by anyone in skip or marked not_bass in artists.json. 2) If the headliner isn't in artists.json, research what they are known for (bio, Beatport genre, label, festival pages; not the venue's or ticket site's 'electronic' category) and add them with genre, style and source; if they aren't bass music add them with not_bass: true and put them in skip. 3) Bass music here is dubstep, riddim, melodic bass/future bass, drum & bass, UK/deep dubstep, wonky/experimental bass, bass house, and bass-adjacent festival trap, livetronica, midtempo and orchestral bass. Breakcore, drill 'n' bass, IDM, cybergrind, digital hardcore, hardcore, techno, trance, regular house, hyperpop, synth-pop, dance pop and pop EDM are not bass music, even when a listing calls them electronic. 4) If you can't confirm from a source that the headliner plays bass music, leave the show out and mention it in the update message. 5) A show's genre is always its headliner's genre in artists.json, never the venue's or event's category. Every show has a support list: [] when no support acts are announced.",
-  "updated": "2026-11-27",
-  "checked": "2026-11-27",
+  "updated": "2026-12-04",
+  "checked": "2026-12-04",
   "links": {
     "Whales": {
       "sc": "https://soundcloud.com/whalesfm",
@@ -49,6 +49,36 @@
     },
     "Modestep": {
       "sc": "https://soundcloud.com/modestep"
+    },
+    "Flux Pavilion": {
+      "sc": "https://soundcloud.com/flux-pavilion"
+    },
+    "TYNAN": {
+      "sc": "https://soundcloud.com/tynanofficial"
+    },
+    "Levity": {
+      "sc": "https://soundcloud.com/levity_music"
+    },
+    "Effin": {
+      "sc": "https://soundcloud.com/effin"
+    },
+    "Boogie T": {
+      "sc": "https://soundcloud.com/boogietmusic"
+    },
+    "Maddy O'Neal": {
+      "sc": "https://soundcloud.com/maddy-oneal"
+    },
+    "Liquid Stranger": {
+      "sc": "https://soundcloud.com/liquidstranger"
+    },
+    "ALLEYCVT": {
+      "sc": "https://soundcloud.com/alleycvt"
+    },
+    "TroyBoi": {
+      "sc": "https://soundcloud.com/troyboi"
+    },
+    "LSDREAM": {
+      "sc": "https://soundcloud.com/lsdream"
     }
   },
   "locals": [
@@ -394,7 +424,8 @@
       "title": "Sullivan King",
       "support": [
         "Avello",
-        "CHYL"
+        "CHYL",
+        "Azassin"
       ],
       "venue": "Radius",
       "addr": "640 W Cermak Rd",
@@ -434,6 +465,20 @@
       "url": "https://thedailyfrequency.com/2026/10/06/zeds-dead-chicago-2026/"
     },
     {
+      "id": "hydraulix-2026-12-05",
+      "date": "2026-12-05",
+      "doors": "22:00",
+      "title": "Hydraulix",
+      "tag": "Taylor Aesthetics Presents",
+      "support": [],
+      "venue": "Bourbon on Division",
+      "addr": "2050 W Division St",
+      "city": "Chicago",
+      "genre": "dubstep",
+      "added": "2026-12-04",
+      "url": "https://posh.vip/e/taylor-aesthetics-presents-hydraulix"
+    },
+    {
       "id": "hex-cougar-acyan",
       "date": "2026-12-11",
       "doors": null,
@@ -447,6 +492,31 @@
       "age": "21+",
       "added": "2026-11-13",
       "url": "https://sound-bar.com/events/hex-cougar-x-acyan-live-laugh-trap-tour/"
+    },
+    {
+      "id": "sanzu-mythm-2026-12-11",
+      "date": "2026-12-11",
+      "doors": "20:00",
+      "title": "Sanzu x MYTHM",
+      "tag": "Death Match Tour",
+      "support": [
+        "Nomzio",
+        "Lioness b2b Dreadful Dubs",
+        "Galint b2b Kuna",
+        "KYL",
+        "MVC 10",
+        "Atronyx b2b D.A.W.N",
+        "Ziggz",
+        "Piggybank"
+      ],
+      "venue": "Bass Station",
+      "addr": "300 Lakehurst Rd",
+      "city": "Waukegan",
+      "genre": "riddim",
+      "price": "from $36.39",
+      "age": "18+",
+      "added": "2026-12-04",
+      "url": "https://theticketing.co/e/sanzumythm"
     },
     {
       "id": "jason-leech",
@@ -520,6 +590,29 @@
       "url": "https://www.jambase.com/show/modestep-sound-bar-20261218"
     },
     {
+      "id": "rzrkt-astrl-avenue-2026-12-19",
+      "date": "2026-12-19",
+      "doors": "20:00",
+      "title": "RZRKT",
+      "tag": "Astrl Avenue: December",
+      "support": [
+        "Hazcat",
+        "VioletStorm",
+        "Lewis Bar & Grill",
+        "Klown Posse",
+        "Korantine",
+        "Klassix"
+      ],
+      "venue": "Bass Station",
+      "addr": "300 Lakehurst Rd",
+      "city": "Waukegan",
+      "genre": "dubstep",
+      "price": "from $27.55",
+      "age": "21+",
+      "added": "2026-12-04",
+      "url": "https://theticketing.co/e/astrlavenuerzrkt"
+    },
+    {
       "id": "paper-skies",
       "date": "2026-12-19",
       "doors": "22:00",
@@ -531,6 +624,20 @@
       "city": "Chicago",
       "genre": "melodic",
       "url": "https://posh.vip/e/paper-skies-greyscale-tour"
+    },
+    {
+      "id": "viperactive-2026-12-19",
+      "date": "2026-12-19",
+      "doors": "22:00",
+      "title": "Viperactive",
+      "support": [],
+      "venue": "Chop Shop",
+      "addr": "2033 W North Ave",
+      "city": "Chicago",
+      "genre": "dubstep",
+      "flag": "Only one listing site (19hz, linking to DICE) shows this so far. Confirm before buying.",
+      "added": "2026-12-04",
+      "url": "https://dice.fm/event/3kqq6v-viperactive-19th-dec-chop-shop-chicago-tickets"
     },
     {
       "id": "flosstradamus-2026-12-26",
@@ -604,6 +711,21 @@
       "city": "Chicago",
       "genre": "wonky",
       "url": "https://www.tixr.com/groups/ramovatheatre/events/know-good-presents-against-all-odds-tour-192012"
+    },
+    {
+      "id": "the-resistance-2027-01-23",
+      "date": "2027-01-23",
+      "doors": "21:00",
+      "title": "The Resistance",
+      "tag": "Rise of the Shadowcell Tour",
+      "support": [],
+      "venue": "Chop Shop",
+      "addr": "2033 W North Ave",
+      "city": "Chicago",
+      "genre": "riddim",
+      "flag": "Only one listing site (19hz, linking to DICE) shows this so far. Confirm before buying.",
+      "added": "2026-12-04",
+      "url": "https://dice.fm/event/xe3gne-the-resistance-rise-of-the-shadowcell-tour-23rd-jan-chop-shop-chicago-tickets"
     },
     {
       "id": "levity-1",
@@ -683,6 +805,24 @@
       "url": "https://ramovachicago.com/calendar"
     },
     {
+      "id": "spag-2027-02-06",
+      "date": "2027-02-06",
+      "doors": "20:00",
+      "title": "SPAG",
+      "tag": "This Is Spag Tour",
+      "support": [
+        "PNTHER"
+      ],
+      "venue": "Bass Station",
+      "addr": "300 Lakehurst Rd",
+      "city": "Waukegan",
+      "genre": "dubstep",
+      "price": "from $22.99",
+      "age": "18+",
+      "added": "2026-12-04",
+      "url": "https://theticketing.co/e/spagchi"
+    },
+    {
       "id": "boogie-t",
       "date": "2027-02-12",
       "doors": "22:00",
@@ -714,7 +854,7 @@
     {
       "id": "ydg",
       "date": "2027-02-13",
-      "doors": null,
+      "doors": "22:00",
       "title": "YDG",
       "support": [],
       "venue": "Cermak Hall at Radius",
@@ -723,7 +863,8 @@
       "added": "2026-11-20",
       "url": "https://themusicuniverse.com/?p=163636",
       "tag": "Lucid Dreams Tour",
-      "addr": "640 W Cermak Rd"
+      "addr": "640 W Cermak Rd",
+      "age": "18+"
     },
     {
       "id": "cyclops",
@@ -792,6 +933,24 @@
       "genre": "wonky",
       "added": "2026-10-31",
       "url": "https://www.songkick.com/concerts/43489304-mersiv-at-shed-the-salt-shed"
+    },
+    {
+      "id": "hi-im-ghost-2027-02-27",
+      "date": "2027-02-27",
+      "doors": "20:00",
+      "title": "Hi I'm Ghost",
+      "tag": "Spooky Riddim Anniversary Tour",
+      "support": [
+        "Vibrant Illusion"
+      ],
+      "venue": "Bass Station",
+      "addr": "300 Lakehurst Rd",
+      "city": "Waukegan",
+      "genre": "riddim",
+      "price": "from $22.99",
+      "age": "18+",
+      "added": "2026-12-04",
+      "url": "https://theticketing.co/e/hiimghostchi"
     },
     {
       "id": "kayzo-hhunter-night-1",
@@ -869,13 +1028,29 @@
       "url": "https://concordmusichall.com/calendar/taiki-nulight-2/"
     },
     {
+      "id": "layz-2027-03-20",
+      "date": "2027-03-20",
+      "doors": "22:00",
+      "title": "LAYZ",
+      "support": [],
+      "venue": "Radius",
+      "addr": "640 W Cermak Rd",
+      "city": "Chicago",
+      "genre": "riddim",
+      "age": "18+",
+      "added": "2026-12-04",
+      "url": "https://www.radius-chicago.com/events/detail/1670881"
+    },
+    {
       "id": "lsdream",
       "date": "2027-03-27",
       "doors": "22:00",
       "title": "LSDREAM",
       "tag": "Bee Here Now Tour",
       "support": [
-        "Seth David"
+        "Seth David b2b Steller",
+        "rSun",
+        "Fossils"
       ],
       "venue": "Radius",
       "addr": "640 W Cermak Rd",
@@ -1119,7 +1294,7 @@
       "lineup": "tba",
       "last": "Oct 9–11, 2026",
       "url": "https://www.sevenstarsfest.com/",
-      "note": "GRiZ's festival. It's in central Virginia, not the Midwest, so plan on a flight or a long drive."
+      "note": "GRiZ's festival. In late October 2026 GRiZ said it won't return to Oak Ridge Farm, and it's on indefinite hiatus with no timeline for a return."
     }
   ]
 }
