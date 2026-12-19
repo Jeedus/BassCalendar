@@ -1175,6 +1175,35 @@
    "genre": "house",
    "style": "bass house / trap (OWSLA, Mad Decent)",
    "source": "https://en.wikipedia.org/wiki/Valentino_Khan"
+  },
+  "Devault": {
+   "genre": "melodic",
+   "style": "future bass / trap, more dance-leaning lately",
+   "confidence": "medium",
+   "source": "https://raverrafting.com/devault-puts-forth-genre-blending-remix/2017/05/26"
+  },
+  "Fantasm": {
+   "genre": "adj",
+   "style": "techno / hard dance (Manchester)",
+   "not_bass": true,
+   "source": "https://edmdancedirectory.com/djs/fantasm"
+  },
+  "Riordan": {
+   "genre": "house",
+   "style": "house / tech house / UK garage",
+   "not_bass": true,
+   "source": "https://thisisframework.com/artist/riordan/"
+  },
+  "Lynnic & ItsArius": {
+   "genre": "melodic",
+   "style": "melodic house / melodic deep house",
+   "not_bass": true,
+   "source": "https://www.eventim.de/en/artist/lynnic/"
+  },
+  "Jiqui": {
+   "genre": "riddim",
+   "style": "riddim",
+   "source": "https://en.wikipedia.org/wiki/Riddim_(EDM)"
   }
  }
 }

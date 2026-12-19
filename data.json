@@ -1,7 +1,7 @@
 {
   "_rules": "Never change or reuse an existing show id or festival id. Crew RSVPs are saved against these ids, so renaming one erases everyone's plans for it. New shows get new ids; fix typos in title/venue/etc but keep the id. GENRE GATE (non-bass acts have slipped in three times: hard techno, dance pop, breakcore), check every new show before adding it: 1) Never add a show headlined by anyone in skip or marked not_bass in artists.json. 2) If the headliner isn't in artists.json, research what they are known for (bio, Beatport genre, label, festival pages; not the venue's or ticket site's 'electronic' category) and add them with genre, style and source; if they aren't bass music add them with not_bass: true and put them in skip. 3) Bass music here is dubstep, riddim, melodic bass/future bass, drum & bass, UK/deep dubstep, wonky/experimental bass, bass house, and bass-adjacent festival trap, livetronica, midtempo and orchestral bass. Breakcore, drill 'n' bass, IDM, cybergrind, digital hardcore, hardcore, techno, trance, regular house, hyperpop, synth-pop, dance pop and pop EDM are not bass music, even when a listing calls them electronic. 4) If you can't confirm from a source that the headliner plays bass music, leave the show out and mention it in the update message. 5) A show's genre is always its headliner's genre in artists.json, never the venue's or event's category. Every show has a support list: [] when no support acts are announced.",
-  "updated": "2026-12-11",
-  "checked": "2026-12-11",
+  "updated": "2026-12-18",
+  "checked": "2026-12-18",
   "links": {
     "Whales": {
       "sc": "https://soundcloud.com/whalesfm",
@@ -112,6 +112,38 @@
     "MERSIV": {
       "sc": "https://soundcloud.com/mersivsoundproject",
       "sp": "https://open.spotify.com/artist/6JU4RsXcN7rLafs39HwFxf"
+    },
+    "Know Good": {
+      "sc": "https://soundcloud.com/weareknowgood",
+      "sp": "https://open.spotify.com/artist/4iogDJBJ2BO2jl8OkPrfpx"
+    },
+    "Space Laces": {
+      "sc": "https://soundcloud.com/space-laces",
+      "sp": "https://open.spotify.com/artist/37PZXblQTqpEWGdjctNcGP"
+    },
+    "LEVEL UP": {
+      "sc": "https://soundcloud.com/levelup999",
+      "sp": "https://open.spotify.com/artist/1ZpDxqXS6HAvoZyCzQfKRb"
+    },
+    "Hi I'm Ghost": {
+      "sc": "https://soundcloud.com/hiimghostsound",
+      "sp": "https://open.spotify.com/artist/7IyxUmBgkkV4jh7kHoip34"
+    },
+    "Taiki Nulight": {
+      "sc": "https://soundcloud.com/taiki-nulight-uk",
+      "sp": "https://open.spotify.com/artist/4QWmN97HRZya55JvxN3I5a"
+    },
+    "LAYZ": {
+      "sc": "https://soundcloud.com/layzdubz",
+      "sp": "https://open.spotify.com/artist/2ozQcs5XxFaj5fvA02zhwo"
+    },
+    "Nurko": {
+      "sc": "https://soundcloud.com/nurkomusic",
+      "sp": "https://open.spotify.com/artist/757FXqX0Osk2pqtgv4E5v4"
+    },
+    "INFEKT": {
+      "sc": "https://soundcloud.com/infektdubstep",
+      "sp": "https://open.spotify.com/artist/3I6KMDdmPiLE5UQ4XF8Kpl"
     }
   },
   "locals": [
@@ -124,7 +156,10 @@
     "Ninajirachi",
     "Twinsick",
     "Łaszewo",
-    "Temper City"
+    "Temper City",
+    "Fantasm",
+    "Riordan",
+    "Lynnic & ItsArius"
   ],
   "shows": [
     {
@@ -823,9 +858,8 @@
       "addr": "640 W Cermak Rd",
       "city": "Chicago",
       "genre": "dubstep",
-      "flag": "Only Songkick lists this so far",
       "added": "2026-12-11",
-      "url": "https://www.songkick.com/concerts/43561655-space-laces-at-cermak-hall"
+      "url": "https://www.radius-chicago.com/events/detail/1734442"
     },
     {
       "id": "flux-pavilion-2027-02-05",
@@ -898,14 +932,17 @@
       "doors": "22:00",
       "title": "Boogie T",
       "tag": "360 Set",
-      "support": [],
+      "support": [
+        "Maddy O'Neal",
+        "Pretty Sweet"
+      ],
       "venue": "Cermak Hall at Radius",
       "addr": "640 W Cermak Rd",
       "city": "Chicago",
       "genre": "dubstep",
-      "flag": "Only one ticket site lists this so far. Confirm with the venue before buying.",
       "added": "2026-11-13",
-      "url": "https://concerts50.com/show/boogie-t-in-chicago-tickets-feb-12-2027"
+      "url": "https://www.radius-chicago.com/events/detail/1694429",
+      "age": "18+"
     },
     {
       "id": "maddy-oneal",
@@ -917,9 +954,9 @@
       "city": "Chicago",
       "genre": "wonky",
       "added": "2026-11-20",
-      "url": "https://www.songkick.com/concerts/43507287-maddy-oneal-at-cermak-hall",
+      "url": "https://www.radius-chicago.com/events/detail/1694429",
       "addr": "640 W Cermak Rd",
-      "flag": "Only one ticket site lists this so far. Confirm with the venue before buying."
+      "age": "18+"
     },
     {
       "id": "ydg",
@@ -975,7 +1012,7 @@
       "date": "2027-02-20",
       "doors": "19:00",
       "title": "LEVEL UP",
-      "tag": "The Ritual Tour",
+      "tag": "The Ritual Tour 2027",
       "support": [
         "Costa",
         "St. Mary",
@@ -1037,7 +1074,8 @@
       "city": "Chicago",
       "genre": "dubstep",
       "url": "https://www.eventworld.com/alleycvt-chicago-tickets-03-05-2027/event/584705",
-      "tag": "Beginning of Forever Tour"
+      "tag": "Beginning of Forever Tour",
+      "age": "17+"
     },
     {
       "id": "kayzo-hhunter-night-1",
@@ -1100,11 +1138,28 @@
       "url": "https://concordmusichall.com/calendar/taiki-nulight-2/"
     },
     {
+      "id": "devault-2027-03-13",
+      "date": "2027-03-13",
+      "doors": "22:00",
+      "title": "Devault",
+      "support": [],
+      "genre": "melodic",
+      "url": "https://www.radius-chicago.com/events/detail/1734443",
+      "venue": "Radius",
+      "addr": "640 W Cermak Rd",
+      "city": "Chicago",
+      "age": "18+",
+      "added": "2026-12-18"
+    },
+    {
       "id": "layz-2027-03-20",
       "date": "2027-03-20",
       "doors": "22:00",
       "title": "LAYZ",
-      "support": [],
+      "support": [
+        "Samplifire",
+        "Beastboi"
+      ],
       "venue": "Radius",
       "addr": "640 W Cermak Rd",
       "city": "Chicago",
@@ -1129,7 +1184,7 @@
       "city": "Chicago",
       "genre": "wonky",
       "added": "2026-11-13",
-      "url": "https://concerts50.com/show/lsdream-in-chicago-tickets-mar-27-2027",
+      "url": "https://www.radius-chicago.com/events/detail/1686681",
       "age": "18+"
     },
     {
@@ -1145,6 +1200,25 @@
       "flag": "Only concerts50 lists this so far",
       "added": "2026-12-11",
       "url": "https://concerts50.com/show/nurko-in-chicago-tickets-apr-10-2027"
+    },
+    {
+      "id": "ravenscoon-2027-04-16",
+      "date": "2027-04-16",
+      "doors": "22:00",
+      "title": "Ravenscoon",
+      "tag": "Sanctuary Tour",
+      "support": [
+        "Hairitage",
+        "Jiqui"
+      ],
+      "venue": "Concord Music Hall",
+      "addr": "2047 N Milwaukee Ave",
+      "city": "Chicago",
+      "genre": "wonky",
+      "price": "$24.50",
+      "age": "18+",
+      "added": "2026-12-18",
+      "url": "https://concordmusichall.com/calendar/ravenscoon-2/"
     },
     {
       "id": "infekt-concord-2027-05-22",
