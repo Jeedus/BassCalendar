@@ -1204,6 +1204,38 @@
    "genre": "riddim",
    "style": "riddim",
    "source": "https://en.wikipedia.org/wiki/Riddim_(EDM)"
+  },
+  "Yheti": {
+   "genre": "wonky",
+   "style": "surrealist, multi-genre psychedelic bass",
+   "source": "https://last.fm/music/Yheti/+wiki"
+  },
+  "Toadface": {
+   "genre": "wonky",
+   "style": "psychedelic bass, frequent Yheti collaborator",
+   "confidence": "medium",
+   "source": "https://www.sputnikmusic.com/bands/Toadface/83467/"
+  },
+  "Esseks": {
+   "genre": "wonky",
+   "style": "off-kilter, experimental bass",
+   "source": "https://www.insomniac.com/music/artists/esseks/"
+  },
+  "Snuffy": {
+   "genre": "dubstep",
+   "style": "140 / dubstep with breaks and UK garage",
+   "source": "https://edmidentity.com/2026/07/21/bass-fidelity-009-snuffy/"
+  },
+  "Dack Janiels": {
+   "genre": "dubstep",
+   "style": "dubstep",
+   "source": "https://www.insomniac.com/music/artists/dack-janiels"
+  },
+  "KLOUD": {
+   "genre": "adj",
+   "style": "techno (earlier midtempo releases)",
+   "not_bass": true,
+   "source": "https://edmmaniac.com/?p=118623"
   }
  }
 }

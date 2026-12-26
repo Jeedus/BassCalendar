@@ -1,7 +1,7 @@
 {
   "_rules": "Never change or reuse an existing show id or festival id. Crew RSVPs are saved against these ids, so renaming one erases everyone's plans for it. New shows get new ids; fix typos in title/venue/etc but keep the id. GENRE GATE (non-bass acts have slipped in three times: hard techno, dance pop, breakcore), check every new show before adding it: 1) Never add a show headlined by anyone in skip or marked not_bass in artists.json. 2) If the headliner isn't in artists.json, research what they are known for (bio, Beatport genre, label, festival pages; not the venue's or ticket site's 'electronic' category) and add them with genre, style and source; if they aren't bass music add them with not_bass: true and put them in skip. 3) Bass music here is dubstep, riddim, melodic bass/future bass, drum & bass, UK/deep dubstep, wonky/experimental bass, bass house, and bass-adjacent festival trap, livetronica, midtempo and orchestral bass. Breakcore, drill 'n' bass, IDM, cybergrind, digital hardcore, hardcore, techno, trance, regular house, hyperpop, synth-pop, dance pop and pop EDM are not bass music, even when a listing calls them electronic. 4) If you can't confirm from a source that the headliner plays bass music, leave the show out and mention it in the update message. 5) A show's genre is always its headliner's genre in artists.json, never the venue's or event's category. Every show has a support list: [] when no support acts are announced.",
-  "updated": "2026-12-18",
-  "checked": "2026-12-18",
+  "updated": "2026-12-25",
+  "checked": "2026-12-25",
   "links": {
     "Whales": {
       "sc": "https://soundcloud.com/whalesfm",
@@ -144,6 +144,13 @@
     "INFEKT": {
       "sc": "https://soundcloud.com/infektdubstep",
       "sp": "https://open.spotify.com/artist/3I6KMDdmPiLE5UQ4XF8Kpl"
+    },
+    "Ravenscoon": {
+      "sc": "https://soundcloud.com/ravenscoon"
+    },
+    "Esseks": {
+      "sc": "https://soundcloud.com/esseks",
+      "sp": "https://open.spotify.com/artist/27mChCxMpfmLnXhdD07DLZ"
     }
   },
   "locals": [
@@ -159,7 +166,8 @@
     "Temper City",
     "Fantasm",
     "Riordan",
-    "Lynnic & ItsArius"
+    "Lynnic & ItsArius",
+    "KLOUD"
   ],
   "shows": [
     {
@@ -758,16 +766,17 @@
     {
       "id": "kai-wachi-navy-pier-2027-01-01",
       "date": "2027-01-01",
-      "doors": null,
+      "doors": "19:00",
       "title": "Kai Wachi",
       "support": [],
-      "venue": "Navy Pier",
+      "venue": "Aon Grand Ballroom at Navy Pier",
       "addr": "600 E Grand Ave",
       "city": "Chicago",
       "genre": "riddim",
-      "flag": "Only listed on concerts50 so far; venue space and start time (7pm) unconfirmed",
       "added": "2026-10-24",
-      "url": "https://concerts50.com/show/kai-wachi-in-chicago-tickets-jan-01-2027"
+      "url": "https://www.tixr.com/groups/navypiereventcenter/events/kai-wachi-360-set-211780",
+      "tag": "360 Set",
+      "age": "18+"
     },
     {
       "id": "tynan",
@@ -859,7 +868,8 @@
       "city": "Chicago",
       "genre": "dubstep",
       "added": "2026-12-11",
-      "url": "https://www.radius-chicago.com/events/detail/1734442"
+      "url": "https://www.radius-chicago.com/events/detail/1734442",
+      "age": "18+"
     },
     {
       "id": "flux-pavilion-2027-02-05",
@@ -894,21 +904,6 @@
       "url": "https://concordmusichall.com/calendar/effin/"
     },
     {
-      "id": "zingara",
-      "date": "2027-02-06",
-      "doors": null,
-      "title": "Zingara",
-      "tag": "The Aliens Are Making Sounds Tour",
-      "support": [],
-      "venue": "Ramova Theatre",
-      "addr": "3520 S Halsted St",
-      "city": "Chicago",
-      "genre": "wonky",
-      "age": "18+",
-      "added": "2026-10-31",
-      "url": "https://ramovachicago.com/calendar"
-    },
-    {
       "id": "spag-2027-02-06",
       "date": "2027-02-06",
       "doors": "20:00",
@@ -925,6 +920,21 @@
       "age": "18+",
       "added": "2026-12-04",
       "url": "https://theticketing.co/e/spagchi"
+    },
+    {
+      "id": "zingara",
+      "date": "2027-02-06",
+      "doors": "22:00",
+      "title": "Zingara",
+      "tag": "The Aliens Are Making Sounds Tour",
+      "support": [],
+      "venue": "Ramova Theatre",
+      "addr": "3520 S Halsted St",
+      "city": "Chicago",
+      "genre": "wonky",
+      "age": "18+",
+      "added": "2026-10-31",
+      "url": "https://ramovachicago.com/calendar"
     },
     {
       "id": "boogie-t",
@@ -959,6 +969,20 @@
       "age": "18+"
     },
     {
+      "id": "yheti-toadface-2027-02-13",
+      "date": "2027-02-13",
+      "doors": null,
+      "title": "Yheti b2b Toadface",
+      "support": [],
+      "venue": "Bourbon on Division",
+      "addr": "2050 W Division St",
+      "city": "Chicago",
+      "genre": "wonky",
+      "age": "21+",
+      "added": "2026-12-25",
+      "url": "https://posh.vip/e/yheti-b2b-toadface"
+    },
+    {
       "id": "ydg",
       "date": "2027-02-13",
       "doors": "22:00",
@@ -968,7 +992,7 @@
       "city": "Chicago",
       "genre": "dubstep",
       "added": "2026-11-20",
-      "url": "https://themusicuniverse.com/?p=163636",
+      "url": "https://www.radius-chicago.com/events/detail/1694767",
       "tag": "Lucid Dreams Tour",
       "addr": "640 W Cermak Rd",
       "age": "18+"
@@ -1010,7 +1034,7 @@
     {
       "id": "level-up",
       "date": "2027-02-20",
-      "doors": "19:00",
+      "doors": "18:00",
       "title": "LEVEL UP",
       "tag": "The Ritual Tour 2027",
       "support": [
@@ -1022,12 +1046,31 @@
       "addr": "1357 N Elston Ave",
       "city": "Chicago",
       "genre": "riddim",
-      "url": "https://concerts50.com/show/level-up-in-chicago-tickets-feb-20-2027"
+      "url": "https://concerts50.com/show/level-up-in-chicago-tickets-feb-20-2027",
+      "age": "17+"
+    },
+    {
+      "id": "esseks-snuffy-2027-02-26",
+      "date": "2027-02-26",
+      "doors": "21:00",
+      "title": "Esseks",
+      "support": [
+        "Snuffy"
+      ],
+      "more": "more support TBA",
+      "venue": "Bourbon on Division",
+      "addr": "2050 W Division St",
+      "city": "Chicago",
+      "genre": "wonky",
+      "price": "$26.29",
+      "age": "21+",
+      "added": "2026-12-25",
+      "url": "https://posh.vip/e/esseks-snuffy"
     },
     {
       "id": "mersiv",
       "date": "2027-02-27",
-      "doors": "20:00",
+      "doors": "19:00",
       "title": "MERSIV",
       "tag": "Nostalgia Tour",
       "support": [
@@ -1041,7 +1084,8 @@
       "city": "Chicago",
       "genre": "wonky",
       "added": "2026-10-31",
-      "url": "https://www.songkick.com/concerts/43489304-mersiv-at-shed-the-salt-shed"
+      "url": "https://www.songkick.com/concerts/43489304-mersiv-at-shed-the-salt-shed",
+      "age": "17+"
     },
     {
       "id": "hi-im-ghost-2027-02-27",
@@ -1089,7 +1133,8 @@
       "city": "Chicago",
       "genre": "dubstep",
       "added": "2026-10-31",
-      "url": "https://concerts50.com/show/kayzo-in-chicago-tickets-mar-05-2027"
+      "url": "https://www.radius-chicago.com/events/detail/1669427",
+      "age": "18+"
     },
     {
       "id": "kayzo-hhunter-night-2",
@@ -1152,6 +1197,22 @@
       "added": "2026-12-18"
     },
     {
+      "id": "pyke-dack-janiels-2027-03-19",
+      "date": "2027-03-19",
+      "doors": "20:00",
+      "title": "PYKE x Dack Janiels",
+      "support": [],
+      "more": "local support TBA",
+      "venue": "Bass Station",
+      "addr": "300 Lakehurst Rd",
+      "city": "Waukegan",
+      "genre": "riddim",
+      "price": "from $24.02",
+      "age": "18+",
+      "added": "2026-12-25",
+      "url": "https://theticketing.co/e/pykedack"
+    },
+    {
       "id": "layz-2027-03-20",
       "date": "2027-03-20",
       "doors": "22:00",
@@ -1188,6 +1249,25 @@
       "age": "18+"
     },
     {
+      "id": "sodown-2027-04-03",
+      "date": "2027-04-03",
+      "doors": "20:00",
+      "title": "SoDown",
+      "tag": "Scenes of Consciousness Tour",
+      "support": [
+        "BLOSSM"
+      ],
+      "more": "local support TBA",
+      "venue": "Bass Station",
+      "addr": "300 Lakehurst Rd",
+      "city": "Waukegan",
+      "genre": "adj",
+      "price": "from $30.21",
+      "age": "18+",
+      "added": "2026-12-25",
+      "url": "https://theticketing.co/e/sodownchi"
+    },
+    {
       "id": "nurko-outset-2027-04-10",
       "date": "2027-04-10",
       "doors": "22:00",
@@ -1197,9 +1277,8 @@
       "addr": "1675 N Elston Ave",
       "city": "Chicago",
       "genre": "melodic",
-      "flag": "Only concerts50 lists this so far",
       "added": "2026-12-11",
-      "url": "https://concerts50.com/show/nurko-in-chicago-tickets-apr-10-2027"
+      "url": "https://www.ticketmaster.com/event/04006587F438806A"
     },
     {
       "id": "ravenscoon-2027-04-16",
@@ -1382,7 +1461,7 @@
       "end": "2027-05-16",
       "sortKey": "2027-05-13",
       "place": "Harmony Park Music Garden",
-      "city": "Ellendale",
+      "city": "Clarks Grove",
       "st": "MN",
       "lineup": "tba",
       "url": "https://www.infrasoundfestival.com/",
@@ -1412,10 +1491,28 @@
       "place": "Chicagoland Speedway",
       "city": "Joliet",
       "st": "IL",
-      "lineup": "tba",
+      "lineup": "full",
       "last": "June 2026 at Northerly Island",
       "url": "https://midwest.beyondwonderland.com/",
-      "note": "Moves from Northerly Island to the Speedway and grows to three days, plus a Thursday June 10 camping pre-party. No lineup yet."
+      "note": "Phase one lineup, announced December 2026, with more artists to come and no set days yet. Dab The Sky is Dabin b2b Said The Sky. Moves from Northerly Island to the Speedway and grows to three days, plus a Thursday June 10 camping pre-party.",
+      "head": 3,
+      "mid": 0,
+      "artists": [
+        "Alison Wonderland",
+        "Kaskade",
+        "Boys Noize",
+        "D.O.D",
+        "Dombresky",
+        "Crankdat",
+        "Sub Focus",
+        "Subtronics",
+        "Tape B",
+        "Dab The Sky",
+        "Da Tweekaz",
+        "Restricted",
+        "Gareth Emery",
+        "VTSS"
+      ]
     },
     {
       "id": "electric-forest-2027",
